@@ -1,1 +1,5 @@
-# Logica-de-Programa-o-IFCE
+# Logica-de-Programação-IFCE
+unidade I
+unidade II
+unidade III
+Professor Pedro Lucas
